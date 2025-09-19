@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">szwarcu</string>
+    <string name="pytanie">Select which colors are not in polish flag?</string>
 </resources>

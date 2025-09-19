@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">szwarcu</string>
+    <string name="pytanie">Wybierz których kolorów nie ma w polskiej fladze</string>
+</resources>
