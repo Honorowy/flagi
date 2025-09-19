@@ -2,4 +2,6 @@
 <resources>
     <string name="app_name">szwarcu</string>
     <string name="pytanie">Wybierz których kolorów nie ma w polskiej fladze</string>
+    <string name="zla_odpowiedz">zla odpowiedz</string>
+    <string name="brawisimo">Brawisimo</string>
 </resources>

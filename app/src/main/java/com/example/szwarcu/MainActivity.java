@@ -30,14 +30,14 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void test2(View view) {
-        Toast.makeText(this, "git", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, R.string.zla_odpowiedz, Toast.LENGTH_SHORT).show();
     }
 
     public void test(View view) {
         Toast.makeText(this, "Kliken", Toast.LENGTH_SHORT).show();
         view.setVisibility(View.INVISIBLE);
         if (licznik == 3){
-            textViewPytanie.setText("Brawisimo");
+            textViewPytanie.setText(R.string.brawisimo);
         }
         licznik++;
     }
