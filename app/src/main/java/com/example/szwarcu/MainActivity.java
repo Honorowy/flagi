@@ -1,6 +1,9 @@
 package com.example.szwarcu;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -9,6 +12,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+
+    private int licznik = 0;
+    private TextView textViewPytanie;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,5 +26,19 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        textViewPytanie = findViewById(R.id.textView);
+    }
+
+    public void test2(View view) {
+        Toast.makeText(this, "git", Toast.LENGTH_SHORT).show();
+    }
+
+    public void test(View view) {
+        Toast.makeText(this, "Kliken", Toast.LENGTH_SHORT).show();
+        view.setVisibility(View.INVISIBLE);
+        if (licznik == 3){
+            textViewPytanie.setText("Brawisimo");
+        }
+        licznik++;
     }
 }
